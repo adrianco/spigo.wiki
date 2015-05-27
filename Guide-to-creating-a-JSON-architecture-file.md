@@ -36,7 +36,7 @@ Set to 1 for everything that lives in a region, and 0 for cross region services 
 
 Dependencies
 ------------
-A list of service names. It must match names defined elsewhere in the file, apart from the special case "eureka" which provides the name service and is always started without being specified explicitly. It's needed to setup cross region priamCassandra services, which need to see all eureka services rather than just the local ones in their own region, so they can find all the priamCassandra nodes globally. The architecture.go validation test will complain if it can't find a dependency and list the valid options.
+A list of service names. It must match names defined elsewhere in the file, apart from the special case "eureka" which provides the name service for each zone and is always started without being specified explicitly. It's needed to setup cross region priamCassandra services, which need to see all eureka services rather than just the local ones in their own region, so they can find all the priamCassandra nodes globally. The architecture.go validation test will complain if it can't find a dependency and list the valid options.
 
 ```
 {
