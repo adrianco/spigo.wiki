@@ -2,6 +2,22 @@ AWS Architecture Center Reference Architecture for Web
 ==========
 This architecture uses ELBs as intermediary steps, and cloudfront backed by S3 for cached static content. [The architecture is described here.](http://aws.amazon.com/architecture/) There are several other interesting architectures listed that could be created for simianviz.
 
+Arch
+----
+Use the same name as the filename to define the architecture, use via: spigo -a aws_ac_ra_web
+
+Description
+----------
+Any text you like that describes the architecture. It will be printed by spigo when it's loaded.
+
+Version
+-------
+Use arch-0.0 for now. Dot-releases will add entries in an upwards compatible way. Major releases will break the ability to read old format files.
+
+Victim
+------
+Name of the service that the chaosmonkey.go package will shut down one member of half way through the run.
+
 Name
 ----
 The color of each service in the simianviz display is currently chosen based on the number of characters in the name. This is why the appserver and webserver below are both the same color. This is a useful hack for now. Names must be unique in the list of services.
