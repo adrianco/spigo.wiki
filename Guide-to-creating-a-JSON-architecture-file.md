@@ -22,5 +22,4 @@ The color of each service in the simianviz display is currently chosen based on 
     ]
 }
 ```
-
-![aws_ac_ra_web](../png/aws_ac_ra_web.png)
+![aws_ac_ra_web](https://github.com/adrianco/spigo/blob/master/png/aws_ac_ra_web.png)
