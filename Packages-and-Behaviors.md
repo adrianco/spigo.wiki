@@ -36,10 +36,10 @@
 
 ### priamCassandra.go - Nanoservice implementing cross region store
 
-### spigo.go - Main program that configures and starts simulation
+### spigo.go - Configure and start simulation
 
 ### staash.go - Nanoservice Storage Tier as a Service
 
-### store.go - Nanoservice implementing generic storage node
+### store.go - Nanoservice implementing generic storage
 
-### zuul.go - Nanoservice implementing proxy routing logic
+### zuul.go - Nanoservice implementing proxy routing
