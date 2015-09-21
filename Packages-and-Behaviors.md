@@ -34,7 +34,7 @@
 
 ### pirate.go - Nanoservice simulating end user social network
 
-### priamCassandra.go - Nanoservice implementing cross region store
+### priamCassandra.go - Nanoservice implementing cross zone triple replicated and sharded store (specify itself as a dependency) that can also connect cross region (specify eureka as a dependency). Sharding uses an evenly partitioned hash "ring" similar to Cassandra, and requests will be passed on to the right nodes to be written, or read.
 
 ### spigo.go - Configure and start simulation
 
